@@ -1,0 +1,50 @@
+{
+    "layer": "bottom",
+    "modules-left": ["hyprland/workspaces", "hyprland/submap"],
+    "modules-center": ["clock"],
+    "modules-right": ["battery", "pulseaudio", "pulseaudio/slider", "tray"],
+    "hyprland/window": {
+        "max-length": 50
+    },
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+          "1": "○",
+          "2": "○",
+          "3": "○",
+          "default": "○",
+          "active": "●" 
+        },
+        "persistent-workspaces": {
+          "*": [ 1, 2, 3]
+        }
+    },
+
+
+    "battery": {
+        "format": "BATTERY : {capacity}%"
+    },
+
+
+    "clock": {
+        "format": "{:%a  |  %d %b  |  %H:%M}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "pulseaudio": {
+	    "format": "VOL : {volume}%",
+	    "scroll-step": 1,
+	    "on-click": "pavucontrol"
+    },
+
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal"
+    },
+
+    "tray": {
+        "spacing": 10
+    }
+}
